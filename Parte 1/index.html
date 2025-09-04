@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfil Profesional Marjory Curo</title>
+    <link rel="shortcut icon" href="assets/profile.jpg" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700,800&display=swap" rel="stylesheet" />
+    <style>
+        /* Estilos para las etiquetas (chips) de tecnologías */
+        .tech-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        .chip {
+            background-color: #642a73;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: default;
+            user-select: none;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+        }
+
+        .chip:hover {
+            background-color: #7e3aa8;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="inicio" class="fade-in">
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#acerca">Objetivo Profesional</a>
+            <a href="#portafolio">Portafolio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <section class="textos-header">
+            <h1>Marjory Astrid Curo Licona</h1>
+            <h2>Estudiante de Ingeniería de Tecnologías de Información y Sistemas</h2>
+        </section>
+        <div class="wave" style="height: 150px; overflow: hidden;">
+            <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M0.00,49.98 C150.00,150.00 349.20,-50.00 500.00,49.98 L500.00,150.00 L0.00,150.00 Z"
+                    style="stroke: none; fill: #fff;"></path>
+            </svg>
+        </div>
+    </header>
+
+    <main>
+        <section id="acerca" class="contenedor sobre-nosotros fade-in">
+            <h2 class="titulo">Objetivo Profesional</h2>
+            <div class="contenedor-sobre-nosotros">
+                <img src="assets/objetivos-para-el-curriculum-en-ingles.jpg" alt="" class="imagen-about-us" />
+                <div class="contenido-textos">
+                    <h3><span>1</span>Desempeño en el área tecnológica</h3>
+                    <p>
+                        Como futuro Ingeniero de Información de Sistemas, mi propósito es aplicar conocimientos en el diseño,
+                        implementación y gestión de soluciones tecnológicas que optimicen procesos empresariales. Aspiro a
+                        participar en proyectos que fortalezcan la transformación digital y generen valor mediante la innovación
+                        y la eficiencia operativa.
+                    </p>
+                    <h3><span>2</span>Crecimiento y proyección profesional</h3>
+                    <p>
+                        Busco desarrollarme en un entorno dinámico donde pueda aportar en la administración de datos, el análisis
+                        de información y la seguridad informática. Mi objetivo es consolidar una carrera profesional que combine
+                        habilidades técnicas y estratégicas, contribuyendo al logro de los objetivos organizacionales y a mi propio
+                        crecimiento profesional.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologias" class="clientes contenedor fade-in">
+            <h2 class="titulo">Tecnologías de Interés</h2>
+            <div class="tech-chips">
+                <span class="chip">Python</span>
+                <span class="chip">SQL</span>
+                <span class="chip">Java</span>
+                <span class="chip">Cloud Computing</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">HTML5</span>
+                <span class="chip">CSS3</span>
+                <span class="chip">Git</span>
+            </div>
+        </section>
+
+        <section id="servicios" class="about-services fade-in">
+            <div class="contenedor">
+                <h2 class="titulo">Intereses y Hobbies</h2>
+                <div class="servicio-cont">
+                    <div class="servicio-ind">
+                        <img src="assets/portafolio.png" alt="Tecnología e Innovación" />
+                        <h3>Tecnología e Innovación</h3>
+                        <p>
+                            Me apasiona aprender sobre nuevas herramientas digitales, lenguajes de programación y tendencias
+                            tecnológicas que potencien mi desarrollo profesional.
+                        </p>
+                    </div>
+                    <div class="servicio-ind">
+                        <img src="assets/ilustracion4.jpg" alt="Trabajo en Equipo" />
+                        <h3>Trabajo en Equipo</h3>
+                        <p>
+                            Disfruto colaborar en proyectos grupales, aportando ideas creativas y escuchando activamente para lograr
+                            objetivos en conjunto.
+                        </p>
+                    </div>
+                    <div class="servicio-ind">
+                        <img src="assets/lectura.jpg" alt="Lectura y Creatividad" />
+                        <h3>Lectura y Creatividad</h3>
+                        <p>
+                            Me gusta leer sobre innovación, diseño y negocios, lo cual enriquece mi visión profesional y fomenta mi
+                            creatividad.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portafolio" class="portafolio fade-in">
+            <div class="contenedor">
+                <h2 class="titulo">Portafolio Personal</h2>
+                <div class="galeria-port">
+                    <div class="imagen-port">
+                        <a href="https://github.com/MarjoryAstridCuroLicona/Portafolio" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/portafolio.png" alt="Portafolio" />
+                            <div class="hover-galeria">
+                                <p>Mi trabajo</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="fade-in">
+        <div class="contenedor-footer">
+            <div class="content-foo">
+                <h4>Linkedin</h4>
+                <li>
+                    <a href="https://www.linkedin.com/in/marjory-astrid-curo-licona-601744252/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </li>
+            </div>
+            <div class="content-foo">
+                <h4>Email</h4>
+                <li><a href="mailto:marjoryastrid@gmail.com">marjoryastrid@gmail.com</a></li>
+            </div>
+            <div class="content-foo">
+                <h4>Teléfono</h4>
+                <p>966160331</p>
+            </div>
+        </div>
+        <h2 class="titulo-final">&copy; Marjory Curo Design | Marjory Curo</h2>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
+
